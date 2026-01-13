@@ -1,4 +1,4 @@
-# React Native Modal Exercise
+# React Native Modal 
 
 A simple React Native exercise built with Expo and TypeScript.
 
